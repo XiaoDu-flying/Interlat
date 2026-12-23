@@ -14,6 +14,10 @@ Interlat: Enabling Agents to Communicate Entirely in Latent Space
     <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
 </p>
 
+## Notice on reported step counts
+
+We recently identified inconsistencies in the reported average step counts across all episodes for some LLaMA-related experiments in Tables 1 and 7. Based on our current analysis, these discrepancies do not affect our main conclusions regarding the effectiveness and compressibility of latent communication. We apologize for any confusion and appreciate the community's understanding
+
 ## 💡 Introduction
 
 **Interlat** is a novel multi-agent communication framework that enables agents to collaborate **entirely in latent space**, bypassing natural language as the communication medium. Instead of transmitting discrete tokens or chain-of-thought plans, agents directly share their **last-layer hidden states** as representations of internal thoughts, allowing richer, more information-preserving interaction.
