@@ -16,7 +16,7 @@ Interlat: Enabling Agents to Communicate Entirely in Latent Space
 
 ## Notice on reported step counts
 
-We recently identified inconsistencies in the reported average step counts across all episodes for some LLaMA-related experiments in Tables 1 and 7. Based on our current analysis, these discrepancies do not affect our main conclusions regarding the effectiveness and compressibility of latent communication. We apologize for any confusion and appreciate the community's understanding
+During a recent self-review, we identified inconsistencies in the reported success rates and average step counts across all episodes for some LLaMA-related experiments in Tables 1 and 7. Based on our current analysis, these discrepancies do not affect our main conclusions regarding the effectiveness and compressibility of latent communication. We apologize for any confusion and appreciate the community's understanding.
 
 ## 💡 Introduction
 
